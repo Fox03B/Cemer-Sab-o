@@ -17,7 +17,7 @@
             color: #333;
         }
         .card {
-            background: white;
+            background: pink;
             padding: 30px;
             border-radius: 20px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.08);
@@ -58,21 +58,30 @@
             height: 100%;
             border: 0;
         }
+        .perfil-container {
+            display: flex;
+            align-items: center;
+        }
     </style>
 </head>
 <body>
 
     <div class="card">
-        <h1>Comer sabão! 🎧</h1>
+        <h1>Comer sabão!</h1>
         <p>Texto legal do Eren aqui</p>
-        
         <div class="video-container">
             <iframe 
                 src="https://www.youtube.com/embed/6JFmoDkbPgQ" 
                 title="YouTube video player" 
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-                allowfullscreen>
+                >
             </iframe>
+        </div>
+        <div class="perfil-container">
+            <img src="https://dk2dv4ezy246u.cloudfront.net/widgets/sSeyHim1Mbi_large.jpg" 
+                alt="Foto de Perfil" 
+                style="width: 50px; height: 50px; border-radius: 50%; object-fit: cover;">
+            <h3>Eren De Vil</h3>
         </div>
     </div>
 
